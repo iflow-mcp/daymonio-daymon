@@ -1,8 +1,11 @@
 {
-  "name": "daymon",
+  "name": "@iflow-mcp/daymonio-daymon",
   "version": "0.1.29",
   "description": "Open source autopilot for Claude",
   "main": "./out/main/index.js",
+  "bin": {
+    "iflow-mcp-daymonio-daymon": "./out/mcp/server.js"
+  },
   "author": "Daymon <hello@daymon.io>",
   "homepage": "https://daymon.io",
   "repository": {
